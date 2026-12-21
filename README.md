@@ -6,7 +6,7 @@
   <img src="./assets/faixa" width="100%" height="13" alt="Faixa">
 </div>
 
-<br>
+<hr>
 
 <div align="left">
 <img
@@ -26,6 +26,7 @@ Sou estudante de tecnologia, formada em Técnico em <b>Informática para Interne
 />
 
 <p align="center">
+  <img src="./assets/brilho" width="5%" alt="Brilho">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" />
   <span>✦</span>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40" />
@@ -43,6 +44,7 @@ Sou estudante de tecnologia, formada em Técnico em <b>Informática para Interne
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" width="40" height="40" />
   <span>✦</span>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="Visual Studio Code" width="40" height="40" />
+  <img src="./assets/brilho" width="5%" alt="Brilho">
 </p>
 
 ---
@@ -93,24 +95,26 @@ Sou estudante de tecnologia, formada em Técnico em <b>Informática para Interne
 ---
 
 <p align="center">
+  <img src="./assets/brilho" width="5%" alt="Brilho">
   <a href="https://github.com/tainamartinsz">
     <img src="https://img.shields.io/badge/GitHub-Tain%C3%A1-7E1C4D?style=for-the-badge&logo=github&logoColor=FEE8F4"
-         width="200" height="30" alt="GitHub" />
+         width="180" height="30" alt="GitHub" />
   </a>
   ✦
   <a href="https://www.linkedin.com/in/tainamartinss">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-7E1C4D?style=for-the-badge&logo=linkedin&logoColor=FEE8F4"
-         width="200" height="30" alt="LinkedIn" />
+         width="180" height="30" alt="LinkedIn" />
   </a>
   ✧
   <a href="https://www.instagram.com/tainamartinsxz">
     <img src="https://img.shields.io/badge/Instagram-Follow-7E1C4D?style=for-the-badge&logo=instagram&logoColor=FEE8F4"
-         width="200" height="30" alt="Instagram" />
+         width="180" height="30" alt="Instagram" />
   </a>
+  <img src="./assets/brilho" width="5%" alt="Brilho">
 </p>
 
 <br>
 
 <div align="center">
-  <img src="./assets/faixa" width="100%" height="13" alt="Faixa">
+  <img src="./assets/faixa" width="100%" height="20" alt="Faixa">
 </div>
