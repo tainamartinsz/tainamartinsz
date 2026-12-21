@@ -10,7 +10,7 @@
 
 <div align="left">
 <img
-  src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=17&pause=1000&color=EA5092&width=900&height=20&vCenter=true&lines=%24+%7B%60CASE+FILE+001%3A+THE+DEVELOPER%60%7D&loop=1&repeat=false"
+  src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=17&pause=1000&color=EA5092&width=900&height=22&vCenter=true&lines=%24+%7B%60CASE+FILE+001%3A+THE+DEVELOPER%60%7D&loop=1&repeat=false"
   alt="CASE FILE 001: THE DEVELOPER"
 />
   <p></p>
@@ -20,7 +20,7 @@ Sou estudante de tecnologia, formada em Técnico em <b>Informática para Interne
 ---
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=17&pause=1000&color=EA5092&width=900&height=20&vCenter=true&lines=%24+%7B%60CASE+FILE+002%3A+THE+TOOLS%60%7D&loop=1&repeat=false"
+  src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=17&pause=1000&color=EA5092&width=900&height=22&vCenter=true&lines=%24+%7B%60CASE+FILE+002%3A+THE+TOOLS%60%7D&loop=1&repeat=false"
   alt="CASE FILE 002: THE TOOLS"
 />
 
@@ -47,21 +47,64 @@ Sou estudante de tecnologia, formada em Técnico em <b>Informática para Interne
 ---
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=17&pause=1000&color=EA5092&width=900&height=20&vCenter=true&lines=%24+%7B%60CASE+FILE+003%3A+THE+EVIDENCE%60%7D&loop=1&repeat=false"
+  src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=17&pause=1000&color=EA5092&width=900&height=22&vCenter=true&lines=%24+%7B%60CASE+FILE+003%3A+THE+EVIDENCE%60%7D&loop=1&repeat=false"
   alt="CASE FILE 003: THE EVIDENCE"
 />
+
+
+<table>
+  <tr>
+    <td width="35%" align="center" valign="middle">
+      <img src="./assets/divideAqui" width="100%" alt="DivideAqui">
+    </td>
+    <td width="65%" valign="middle">
+      <img src="https://img.shields.io/badge/✦_DivideAqui-FEE8F4?style=for-the-badge&labelColor=7E1C4D&color=7E1C4D" alt="DivideAqui">
+      <p>Plataforma para gerenciamento de contas compartilhadas, facilitando a <b>divisão de despesas</b> entre amigos e familiares.</p>
+      <p>
+        <code>HTML5</code> <code>CSS3</code> <code>React</code> <code>TypeScript</code> <code>JavaScript</code> <code>PostgreSQL</code>
+      </p>
+      <a href="LINK_DO_REPOSITORIO">
+        <img src="https://img.shields.io/badge/ACCESSAR%20REPOSITÓRIO-EA5092?style=for-the-badge&logo=github&logoColor=FEE8F4" alt="Acessar repositório">
+      </a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="35%" align="center" valign="middle">
+      <img src="./assets/calculadora" width="90%" alt="Calculadora">
+    </td>
+    <td width="65%" valign="middle">
+      <img src="https://img.shields.io/badge/✦_Calculadora-FEE8F4?style=for-the-badge&labelColor=7E1C4D&color=7E1C4D" alt="Calculadora">
+      <p>Calculadora desenvolvida para <b>praticar</b> lógica de programação, manipulação do DOM e operações matemáticas com JavaScript.</p>
+      <p>
+        <code>JavaScript</code> <code>HTML5</code> <code>CSS3</code>
+      </p>
+      <a href="LINK_DO_REPOSITORIO">
+        <img src="https://img.shields.io/badge/ACCESSAR%20REPOSITÓRIO-EA5092?style=for-the-badge&logo=github&logoColor=FEE8F4" alt="Acessar repositório">
+      </a>
+    </td>
+  </tr>
+</table>
+
 
 ---
 
 <p align="center">
-  <a href="LINK_DO_SEU_GITHUB">
-    <img src="https://img.shields.io/badge/GitHub-Tain%C3%A1-7E1C4D?style=for-the-badge&logo=github&logoColor=FEE8F4" alt="GitHub" />
+  <a href="https://github.com/tainamartinsz">
+    <img src="https://img.shields.io/badge/GitHub-Tain%C3%A1-7E1C4D?style=for-the-badge&logo=github&logoColor=FEE8F4"
+         width="200" height="30" alt="GitHub" />
   </a>
-  <a href="www.linkedin.com/in/tainámartinss">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-EA5092?style=for-the-badge&logo=linkedin&logoColor=FEE8F4" alt="LinkedIn" />
+  ✦
+  <a href="https://www.linkedin.com/in/tainamartinss">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-7E1C4D?style=for-the-badge&logo=linkedin&logoColor=FEE8F4"
+         width="200" height="30" alt="LinkedIn" />
   </a>
-  <a href="https://www.instagram.com/tainamartinsxz?jplx=bXFjdHM1eXZtdHo2">
-    <img src="https://img.shields.io/badge/Instagram-Follow-2A0F1E?style=for-the-badge&logo=instagram&logoColor=FEE8F4" alt="Instagram" />
+  ✧
+  <a href="https://www.instagram.com/tainamartinsxz">
+    <img src="https://img.shields.io/badge/Instagram-Follow-7E1C4D?style=for-the-badge&logo=instagram&logoColor=FEE8F4"
+         width="200" height="30" alt="Instagram" />
   </a>
 </p>
 
