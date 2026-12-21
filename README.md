@@ -66,7 +66,7 @@ Sou estudante de tecnologia, formada em Técnico em <b>Informática para Interne
       <p>
         <code>HTML5</code> <code>CSS3</code> <code>React</code> <code>TypeScript</code> <code>JavaScript</code> <code>PostgreSQL</code>
       </p>
-      <a href="LINK_DO_REPOSITORIO">
+      <a href="https://github.com/DivideAqui/DivideAqui-Frontend">
         <img src="https://img.shields.io/badge/ACCESSAR%20REPOSITÓRIO-EA5092?style=for-the-badge&logo=github&logoColor=FEE8F4" alt="Acessar repositório">
       </a>
     </td>
@@ -84,7 +84,7 @@ Sou estudante de tecnologia, formada em Técnico em <b>Informática para Interne
       <p>
         <code>JavaScript</code> <code>HTML5</code> <code>CSS3</code>
       </p>
-      <a href="LINK_DO_REPOSITORIO">
+      <a href="https://github.com/tainamartinsz/Calculadora">
         <img src="https://img.shields.io/badge/ACCESSAR%20REPOSITÓRIO-EA5092?style=for-the-badge&logo=github&logoColor=FEE8F4" alt="Acessar repositório">
       </a>
     </td>
