@@ -13,6 +13,7 @@
   src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=17&pause=1000&color=EA5092&width=900&height=22&vCenter=true&lines=%24+%7B%60CASE+FILE+001%3A+THE+DEVELOPER%60%7D&loop=1&repeat=false"
   alt="CASE FILE 001: THE DEVELOPER"
 />
+  
   <p></p>
 Sou estudante de tecnologia, formada em Técnico em <b>Informática para Internet</b>, apaixonada por programação e design. Gosto de unir criatividade e tecnologia para desenvolver experiências digitais funcionais, intuitivas e visualmente atrativas. Estou sempre aprendendo, explorando novas ferramentas e transformando ideias em projetos.
 </div>
