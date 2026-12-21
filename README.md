@@ -25,31 +25,9 @@ Sou estudante de tecnologia, formada em Técnico em <b>Informática para Interne
   alt="CASE FILE 002: THE TOOLS"
 />
 
-<p><b>Tecnologias e ferramentas</b> que utilizo no desenvolvimento de projetos e na construção das minhas soluções digitais.</p>
-
-<br>
-
-<p align="center">
-  <img src="./assets/brilho" width="5%" alt="Brilho">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40" />
-  <span>✦</span>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40" />
-  <span>✧</span>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" />
-  <span>✦</span>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40" />
-  <span>✦</span>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="40" height="40" />
-  <span>✧</span>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40" />
-  <span>✧</span>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40" />
-  <span>✧</span>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="Visual Studio Code" width="40" height="40" />
-  <span>✦</span>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" width="40" height="40" />
-  <img src="./assets/brilho" width="5%" alt="Brilho">
-</p>
+<div align="center">
+  <img src="./assets/icones" width="60%" alt="Icones">
+</div>
 
 ---
 
