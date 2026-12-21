@@ -10,7 +10,7 @@
 
 <div align="left">
 <img
-  src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=17&pause=1000&color=EA5092&width=900&height=22&vCenter=true&lines=%24+%7B%60CASE+FILE+001%3A+THE+DEVELOPER%60%7D&loop=1&repeat=false"
+  src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=17&pause=1000&duration=2500&color=EA5092&width=900&height=22&vCenter=true&lines=%24+%7B%60CASE+FILE+001%3A+THE+DEVELOPER%60%7D&repeat=true"
   alt="CASE FILE 001: THE DEVELOPER"
 />
   
@@ -21,36 +21,40 @@ Sou estudante de tecnologia, formada em Técnico em <b>Informática para Interne
 ---
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=17&pause=1000&color=EA5092&width=900&height=22&vCenter=true&lines=%24+%7B%60CASE+FILE+002%3A+THE+TOOLS%60%7D&loop=1&repeat=false"
+  src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=17&pause=1000&duration=2500&color=EA5092&width=900&height=22&vCenter=true&lines=%24+%7B%60CASE+FILE+002%3A+THE+TOOLS%60%7D&repeat=true"
   alt="CASE FILE 002: THE TOOLS"
 />
 
+<p><b>Tecnologias e ferramentas</b> que utilizo no desenvolvimento de projetos e na construção das minhas soluções digitais.</p>
+
+<br>
+
 <p align="center">
   <img src="./assets/brilho" width="5%" alt="Brilho">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40" />
+  <span>✦</span>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40" />
+  <span>✧</span>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" />
   <span>✦</span>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40" />
   <span>✦</span>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40" />
-  <span>✦</span>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="40" height="40" />
   <span>✧</span>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40" />
   <span>✧</span>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40" />
   <span>✧</span>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="40" height="40" />
-  <span>✧</span>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" width="40" height="40" />
-  <span>✦</span>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="Visual Studio Code" width="40" height="40" />
+  <span>✦</span>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" width="40" height="40" />
   <img src="./assets/brilho" width="5%" alt="Brilho">
 </p>
 
 ---
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=17&pause=1000&color=EA5092&width=900&height=22&vCenter=true&lines=%24+%7B%60CASE+FILE+003%3A+THE+EVIDENCE%60%7D&loop=1&repeat=false"
+  src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=17&pause=1000&duration=2500&color=EA5092&width=900&height=22&vCenter=true&lines=%24+%7B%60CASE+FILE+003%3A+THE+EVIDENCE%60%7D&repeat=true"
   alt="CASE FILE 003: THE EVIDENCE"
 />
 
@@ -58,7 +62,7 @@ Sou estudante de tecnologia, formada em Técnico em <b>Informática para Interne
 <table>
   <tr>
     <td width="35%" align="center" valign="middle">
-      <img src="./assets/divideAqui" width="100%" alt="DivideAqui">
+      <img src="./assets/divideaqui" width="70%" alt="DivideAqui">
     </td>
     <td width="65%" valign="middle">
       <img src="https://img.shields.io/badge/✦_DivideAqui-FEE8F4?style=for-the-badge&labelColor=7E1C4D&color=7E1C4D" alt="DivideAqui">
@@ -76,7 +80,7 @@ Sou estudante de tecnologia, formada em Técnico em <b>Informática para Interne
 <table>
   <tr>
     <td width="35%" align="center" valign="middle">
-      <img src="./assets/calculadora" width="90%" alt="Calculadora">
+      <img src="./assets/Calculadora" width="70%" alt="Calculadora">
     </td>
     <td width="65%" valign="middle">
       <img src="https://img.shields.io/badge/✦_Calculadora-FEE8F4?style=for-the-badge&labelColor=7E1C4D&color=7E1C4D" alt="Calculadora">
@@ -102,8 +106,7 @@ Sou estudante de tecnologia, formada em Técnico em <b>Informática para Interne
   </a>
   ✦
   <a href="https://www.linkedin.com/in/tainamartinss">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-7E1C4D?style=for-the-badge&logo=linkedin&logoColor=FEE8F4"
-         width="180" height="30" alt="LinkedIn" />
+       <img src="https://img.shields.io/badge/LinkedIn-Connect-7E1C4D?style=for-the-badge&logo=linkedin&logoColor=white" width="180" height="30" alt="LinkedIn"/>
   </a>
   ✧
   <a href="https://www.instagram.com/tainamartinsxz">
