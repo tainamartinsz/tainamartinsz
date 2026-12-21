@@ -2,7 +2,11 @@
   <img src="./assets/bannerNome.gif" width="100%" alt="Banner do Perfil" style="border-radius: 100px;">
 </div>
 
----
+<div align="center">
+  <img src="./assets/faixa" width="100%" height="13" alt="Faixa">
+</div>
+
+<br>
 
 <div align="left">
 <img
@@ -60,3 +64,9 @@ Sou estudante de tecnologia, formada em Técnico em <b>Informática para Interne
     <img src="https://img.shields.io/badge/Instagram-Follow-2A0F1E?style=for-the-badge&logo=instagram&logoColor=FEE8F4" alt="Instagram" />
   </a>
 </p>
+
+<br>
+
+<div align="center">
+  <img src="./assets/faixa" width="100%" height="13" alt="Faixa">
+</div>
